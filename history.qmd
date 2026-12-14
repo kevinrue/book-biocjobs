@@ -16,6 +16,11 @@
 - **7 October 2026 — CoFest report published.** A second blog post documents
   the collaboration, lessons, and plans for continued testing and refinement
   [@ruealbrecht2026cofest].
+- **9–10 December 2026 — BioFAIR Methods Commons hackathon.** An internal
+  hackathon advanced several parts of the approach: running an exemplar
+  single-cell workflow on Seqera Cloud, producing an RO-Crate and capturing
+  outputs, and planning improvements to BiocJobs for generating and testing
+  Nextflow modules.
 
 ## Sources
 
