@@ -3,6 +3,8 @@
 The aim of the *BiocJobs* project is to facilitate the dissemination and reuse of computational methods implemented in Bioconductor packages.
 BiocJobs makes suitable methods available as ready-to-use components for workflow managers such as Nextflow, Galaxy, and WDL.
 
+![BiocJobs allows Bioconductor package developers to declare dispatchable analysis tasks alongside their R packages, generating representations for different workflow systems from a shared specification.​](images/biocjobs-workflow.jpg)
+
 Many Bioconductor analyses are interactive and exploratory, but others are well suited to batch execution: they take files and parameters as input and produce files as output.
 Today, using these analyses in a workflow often requires a wrapper written and maintained separately from the package.
 Such wrappers can fall out of sync as the package changes, and writing them requires specialist effort.
