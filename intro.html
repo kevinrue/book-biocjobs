@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-4f67ab1e4efc86feb5e21e0983fc9301.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-fd437c11ef914449285a5c26e0daa494.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -166,6 +166,12 @@ ul.task-list li input[type="checkbox"] {
 
 
 <p>The aim of the <em>BiocJobs</em> project is to facilitate the dissemination and reuse of computational methods implemented in Bioconductor packages. BiocJobs makes suitable methods available as ready-to-use components for workflow managers such as Nextflow, Galaxy, and WDL.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/biocjobs-workflow.jpg" class="img-fluid figure-img"></p>
+<figcaption>BiocJobs allows Bioconductor package developers to declare dispatchable analysis tasks alongside their R packages, generating representations for different workflow systems from a shared specification.​</figcaption>
+</figure>
+</div>
 <p>Many Bioconductor analyses are interactive and exploratory, but others are well suited to batch execution: they take files and parameters as input and produce files as output. Today, using these analyses in a workflow often requires a wrapper written and maintained separately from the package. Such wrappers can fall out of sync as the package changes, and writing them requires specialist effort.</p>
 <p>BiocJobs addresses this gap by letting package developers describe a dispatchable job in the package itself. A declaration specifies its inputs, outputs, options, resource needs, and citations; an accompanying R script implements the analysis. The declaration provides a shared, explicit interface that can be used to generate artifacts for multiple workflow systems, rather than maintaining a separate hand-written wrapper for each one.</p>
 <p>The project follows the GA4GH Task Execution Service (TES) task model: stage input files, run one or more containerized commands in sequence, and collect output files. This common model supports projections to Galaxy tools, Nextflow modules, WDL tasks, and TES task templates, while leaving workflow orchestration to the workflow system.</p>
