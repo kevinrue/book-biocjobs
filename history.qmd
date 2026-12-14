@@ -1,0 +1,23 @@
+# BiocJobs timeline
+
+- **June 2026 — The idea takes shape.** Discussions at the ELIXIR All Hands
+  Meeting in Lyon and the Galaxy Community Conference in Clermont-Ferrand
+  converge on package-author-declared jobs that can serve multiple workflow
+  systems [@mahmoud2026biocjobs].
+- **10–14 August 2026 — First implementation.** At the BioC2026 hackathon in
+  Seattle, the team builds a working prototype and demonstrates it with a
+  DESeq2 analysis [@mahmoud2026biocjobs].
+- **21 August 2026 — Project introduced publicly.** A Bioconductor community
+  blog post describes the approach, initial implementation, early evaluations,
+  and ways to contribute [@mahmoud2026biocjobs].
+- **15–17 September 2026 — BioFAIR CoFest.** Bioconductor, Galaxy, and nf-core
+  contributors explore BiocJobs with a single-cell workflow, mapping selected
+  analysis steps to reusable jobs [@ruealbrecht2026cofest].
+- **7 October 2026 — CoFest report published.** A second blog post documents
+  the collaboration, lessons, and plans for continued testing and refinement
+  [@ruealbrecht2026cofest].
+
+## Sources
+
+- [BiocJobs: declaring dispatchable jobs inside Bioconductor packages](https://blog.bioconductor.org/posts/2026-08-21-biocjobs/)
+- [A Collaboration Fest for research software interoperability](https://blog.bioconductor.org/posts/2026-10-07-biofair-cofest/)
