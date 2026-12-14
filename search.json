@@ -20,11 +20,31 @@
     ]
   },
   {
+    "objectID": "history.html",
+    "href": "history.html",
+    "title": "2  BiocJobs timeline",
+    "section": "",
+    "text": "2.1 Sources",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>BiocJobs timeline</span>"
+    ]
+  },
+  {
+    "objectID": "history.html#sources",
+    "href": "history.html#sources",
+    "title": "2  BiocJobs timeline",
+    "section": "",
+    "text": "BiocJobs: declaring dispatchable jobs inside Bioconductor packages\nA Collaboration Fest for research software interoperability\n\n\n\n\n\nMahmoud, Alexandru, Lindsay V. Clark, and Taylor Firman. 2026. “BiocJobs: Declaring Dispatchable Jobs Inside Bioconductor Packages.” Bioconductor community blog, August 21. https://blog.bioconductor.org/posts/2026-08-21-biocjobs/.\n\n\nRue-Albrecht, Kevin, Jyoti Bhogal, Kedar Natarajan, et al. 2026. “A Collaboration Fest for Research Software Interoperability.” Bioconductor community blog, October 7. https://blog.bioconductor.org/posts/2026-10-07-biofair-cofest/.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>BiocJobs timeline</span>"
+    ]
+  },
+  {
     "objectID": "references.html",
     "href": "references.html",
     "title": "References",
     "section": "",
-    "text": "Huber, W., V. J. Carey, R. Gentleman, et al. 2015.\n“Orchestrating High-Throughput Genomic Analysis with\nBioconductor.” Nature Methods 12 (2):\n115–21. http://www.nature.com/nmeth/journal/v12/n2/full/nmeth.3252.html.",
+    "text": "Huber, W., V. J. Carey, R. Gentleman, et al. 2015.\n“Orchestrating High-Throughput Genomic Analysis with\nBioconductor.” Nature Methods 12 (2):\n115–21. http://www.nature.com/nmeth/journal/v12/n2/full/nmeth.3252.html.\n\n\nMahmoud, Alexandru, Lindsay V. Clark, and Taylor Firman. 2026.\n“BiocJobs: Declaring Dispatchable Jobs Inside Bioconductor\nPackages.” Bioconductor community blog, August 21. https://blog.bioconductor.org/posts/2026-08-21-biocjobs/.\n\n\nRue-Albrecht, Kevin, Jyoti Bhogal, Kedar Natarajan, et al. 2026.\n“A Collaboration Fest for Research Software\nInteroperability.” Bioconductor community blog, October 7. https://blog.bioconductor.org/posts/2026-10-07-biofair-cofest/.",
     "crumbs": [
       "References"
     ]
